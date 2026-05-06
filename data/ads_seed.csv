@@ -1,0 +1,6 @@
+ad_id,ad_text,segment,product,source
+1,"Кредитная карта с кешбэком до 10%",all,credit_card,manual
+2,"Верните до 15% с каждой покупки",all,credit_card,manual
+3,"Низкая ставка по кредиту без скрытых платежей",all,credit,manual
+4,"Откройте вклад под высокий процент уже сегодня",all,deposit,manual
+5,"Надёжный вклад для сохранения ваших сбережений",all,deposit,manual
